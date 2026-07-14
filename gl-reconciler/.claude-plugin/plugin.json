@@ -1,0 +1,8 @@
+{
+  "name": "gl-reconciler",
+  "version": "0.1.0",
+  "description": "Named agent that reconciles general ledger accounts: ties balances to subledgers and statements, investigates variances, and produces audit-ready reconciliation workpapers.",
+  "author": {
+    "name": "Anthropic FSI"
+  }
+}

@@ -40,6 +40,23 @@ Start with **financial analysis** — the core plugin that provides shared model
 
 Install these directly from Cowork, browse the full collection here on GitHub, or build your own.
 
+### Named Agents
+
+These plugins each ship a purpose-built sub-agent you can hand a task to. Pick the ones that match your workflow — install any combination alongside the core plugin.
+
+| Agent | How it helps |
+|-------|-------------|
+| **[pitch agent](./pitch-agent)** | Builds, populates, and QCs investment banking pitch decks, teasers, and one-pagers end to end — verifying figures against sources and matching your branded template. |
+| **[gl reconciler](./gl-reconciler)** | Reconciles general ledger accounts during close — ties balances to subledgers and statements, investigates variances, and produces audit-ready workpapers (never plugs a balance). |
+| **[market researcher](./market-researcher)** | Sizes markets (TAM/SAM/SOM), maps competitive landscapes, and delivers cited industry briefs with triangulated, date-stamped figures. |
+
+```bash
+# Named agents — pick the ones you want
+claude plugin install pitch-agent@financial-services-plugins
+claude plugin install gl-reconciler@financial-services-plugins
+claude plugin install market-researcher@financial-services-plugins
+```
+
 ### Partner-Built Plugins
 
 These plugins are built and maintained by our data partners, bringing their financial data and analytics directly into Claude workflows.

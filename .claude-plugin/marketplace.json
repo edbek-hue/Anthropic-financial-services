@@ -20,6 +20,21 @@
       "description": "Equity research tools: earnings analysis, initiating coverage reports, and research workflows"
     },
     {
+      "name": "pitch-agent",
+      "source": "./pitch-agent",
+      "description": "Named agent that builds, populates, and QCs investment banking pitch decks and pitch materials end to end."
+    },
+    {
+      "name": "gl-reconciler",
+      "source": "./gl-reconciler",
+      "description": "Named agent that reconciles general ledger accounts: ties balances to subledgers and statements, investigates variances, and produces audit-ready reconciliation workpapers."
+    },
+    {
+      "name": "market-researcher",
+      "source": "./market-researcher",
+      "description": "Named agent for market and industry research: TAM/SAM/SOM sizing, competitive landscapes, market maps, and industry deep-dives with cited sources."
+    },
+    {
       "name": "private-equity",
       "source": "./private-equity",
       "description": "Private equity deal sourcing and workflow tools: company discovery, CRM integration, and founder outreach"

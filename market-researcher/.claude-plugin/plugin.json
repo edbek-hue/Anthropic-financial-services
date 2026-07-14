@@ -1,0 +1,8 @@
+{
+  "name": "market-researcher",
+  "version": "0.1.0",
+  "description": "Named agent for market and industry research: TAM/SAM/SOM sizing, competitive landscapes, market maps, and industry deep-dives with cited sources.",
+  "author": {
+    "name": "Anthropic FSI"
+  }
+}

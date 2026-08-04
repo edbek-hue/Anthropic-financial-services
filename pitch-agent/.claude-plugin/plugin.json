@@ -1,0 +1,8 @@
+{
+  "name": "pitch-agent",
+  "version": "0.1.0",
+  "description": "Named agent that builds, populates, and QCs investment banking pitch decks and pitch materials end to end.",
+  "author": {
+    "name": "Anthropic FSI"
+  }
+}
